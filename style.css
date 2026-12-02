@@ -139,3 +139,50 @@ footer{border-top:1px solid var(--line);margin:42px 0 25px;padding-top:18px;colo
   .lesson>div:first-child{display:flex;align-items:baseline;gap:10px}
   .lesson time:first-child{margin:0}
 }
+
+/* v3 — separate search and timetable screens */
+html{scroll-behavior:auto}
+.brand{padding-left:20px;padding-right:20px}
+#search-screen{max-width:640px;margin:auto}
+#search-screen .intro{padding:32px 0 20px}
+#search-screen h1{max-width:none;font-size:clamp(2.2rem,6vw,3.3rem)}
+#schedule{padding-top:18px}
+.screen-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:20px}
+.screen-nav button{font-size:13px;min-height:44px}
+.back-button{background:transparent;color:var(--accent);border-color:transparent;padding-left:0;text-align:left}
+#schedule .schedule-head{display:block;background:transparent;padding:0 0 16px;border:0}
+#calendar-title{font-size:clamp(1.65rem,4vw,2.4rem);max-width:none;line-height:1.15;letter-spacing:-.045em;margin:0;overflow-wrap:anywhere}
+#calendar-title:focus,#select-title:focus{outline:none}
+#schedule .toolbar{padding:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.week-nav{flex-wrap:nowrap}
+.week-nav strong{min-width:0;flex:1;font-size:clamp(.84rem,2.6vw,1.05rem)}
+.week-nav button{flex-shrink:0}
+.tools{display:flex;flex-wrap:nowrap;align-items:center;margin:10px 0 0}
+.tools>.switch{width:auto}.tools>#today{width:auto}
+.tools .switch button{min-height:38px;padding:6px 12px;font-size:14px}
+.filters{margin-top:10px;border-top:1px solid var(--line);padding-top:9px}
+.filters summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--muted);padding:3px 0}
+.days{margin-top:12px}
+.days button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink)}
+.status{padding:0;margin:13px 0 0;font-size:12px}
+.next-card{margin:12px 0 0;padding:13px 15px;font-size:14px}
+#lessons{padding:0;background:transparent}
+.day-heading{margin:20px 0 8px}
+.lesson{box-shadow:none;border-radius:14px;padding:14px;grid-template-columns:94px 3px minmax(0,1fr);gap:14px}
+.lesson time:first-child{font-size:1.85rem}
+.actions{padding:0;margin-top:18px}
+footer{margin-top:32px}
+@media(max-width:540px){
+ .brand{padding-left:14px;padding-right:14px}
+ #search-screen .intro{padding:25px 0 16px}
+ #schedule{padding-top:12px}
+ .screen-nav{margin-bottom:13px}
+ .screen-nav button{padding-top:7px;padding-bottom:7px}
+ #schedule .toolbar{padding:10px}
+ .lesson{grid-template-columns:75px 3px minmax(0,1fr);gap:10px;padding:12px}
+ .lesson>div:first-child{display:block}
+ .lesson .stripe{width:auto;height:auto}
+ .lesson time:first-child{font-size:1.55rem;margin-bottom:5px}
+ .lesson .end{font-size:.9rem}
+ .lesson h3{font-size:1rem}
+}

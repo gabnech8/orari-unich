@@ -52,7 +52,36 @@ function visible(){return lessons.filter(l=>(!$('subject').value||l.title===$('s
 function renderUpcoming(){const target=$('upcoming');target.hidden=true;if(!loaded)return;const now=Date.now();if(dayKey(now)<week||dayKey(now)>=addDays(week,7))return;const ongoing=lessons.find(l=>l.state==='P'&&Date.parse(l.start)<=now&&Date.parse(l.end)>now);const next=lessons.find(l=>l.state==='P'&&Date.parse(l.start)>now);const l=ongoing||next;if(!l)return;target.hidden=false;target.textContent=ongoing?`In corso · ${l.title} · fino alle ${clock.format(new Date(l.end))}`:`Prossima lezione · ${l.title} · ${longDay.format(new Date(l.start))}, ${clock.format(new Date(l.start))}`;}
 function render(){const root=$('lessons');root.replaceChildren();$('export').disabled=!loaded||!visible().some(l=>l.state==='P');renderUpcoming();if(!loaded)return;const rows=visible();if(!rows.length){root.append(node('p','Nessuna lezione per il periodo e i filtri selezionati.','empty'));return;}let prev='';for(const l of rows){if(l.date!==prev){root.append(node('h3',longDay.format(noon(l.date)),'day-heading'));prev=l.date;}const a=node('article',null,'lesson'+(l.cancelled?' cancel':''));const times=node('div');times.append(node('time',clock.format(new Date(l.start))),node('time',clock.format(new Date(l.end)),'end'));const detail=node('div');detail.append(node('h3',l.title));if(active?.kind==='teacher'&&l.courses.length)detail.append(node('div',l.courses.join(' / '),'detail'));if(l.teachers.length)detail.append(node('div',l.teachers.join(', '),'detail'));detail.append(node('div',l.rooms.join(' / ')||'Aula non indicata','detail'));if(l.type&&l.type!=='Lezione')detail.append(node('div',l.type,'detail'));if(l.cancelled||l.state!=='P')detail.append(node('div',l.cancelled?'ANNULLATA':l.state==='S'?'SOSPESA (stato S)':'Stato Cineca: '+(l.state||'non indicato'),'flag'));a.append(times,node('div',null,'stripe'),detail);root.append(a);}}
 async function load(){if(!active)return;controller?.abort();controller=new AbortController();const local=controller,token=++seq;const timeout=setTimeout(()=>local.abort(),25000);loaded=false;lessons=[];$('subject').replaceChildren(opt('','Tutte le materie'));updateWeek();render();setStatus('Caricamento da Cineca…');$('refresh').disabled=true;try{const isTeacher=active.kind==='teacher';const common={clienteId:'5a65a9ebd9fe4f6d0ccf9df6',pianificazioneTemplate:false,dataInizio:romeMidnight(week),dataFine:romeMidnight(addDays(week,7))};const payload=isTeacher?{...common,matricolaDocente:active.matricola,provvisorio:false}:{...common,mostraImpegniAnnullati:true,mostraIndisponibilitaTotali:true,filtroSfondoId:null,linkCalendarioId:active.id};const r=await fetch(BASE+'/api/Impegni/'+(isTeacher?'impegniCalendarioPubblicoDocente':'getImpegniCalendarioPubblico'),{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload),signal:local.signal});if(!r.ok)throw Error(`HTTP ${r.status}`);const data=await r.json();if(token!==seq)return;lessons=normalise(data,week);loaded=true;for(const t of [...new Set(lessons.map(l=>l.title))].sort((a,b)=>a.localeCompare(b,'it'))) $('subject').append(opt(t,t));setStatus(`${lessons.length} impegni didattici · aggiornato alle ${clock.format(new Date())} (ora italiana)`);render();}catch(e){if(token!==seq)return;setStatus(`Impossibile caricare gli orari (${e.name==='AbortError'?'tempo scaduto':e.message}). Riprova o apri il calendario ufficiale.`,true);}finally{clearTimeout(timeout);if(token===seq)$('refresh').disabled=false;}}
-function openChoice(c){if(!c)return;active=c;saveChoice(c);$('schedule').hidden=false;$('calendar-title').textContent=c.corso;$('chosen').textContent=c.descrizione;$('official').href=c.url;week=monday(dayKey(Date.now()));day=dayKey(Date.now());load();}
+// Two exclusive screens; history stores only a catalog key, not lessons.
+const SCREEN_KEY='orari-unich-screen';
+function choiceKey(c){return c.kind==='teacher'?{kind:'teacher',matricola:c.matricola}:{kind:'course',id:c.id};}
+function resolveChoice(key){
+ if(!key)return null;
+ if(key.kind==='teacher'){const d=teachers.find(d=>d.matricola===key.matricola);return d?{kind:'teacher',matricola:d.matricola,corso:d.nomeCompleto,descrizione:d.dipartimento||'Docente',url:d.calendario}:null;}
+ for(const c of courses){const x=c.calendari.find(x=>x.id===key.id);if(x)return {...x,corso:c.nome,fonte:c.fonte};}return null;
+}
+function restoreFields(c){
+ $('search').value='';$('teacher-search').value='';setMode(c.kind==='teacher'?'teacher':'course');
+ if(c.kind==='teacher')fillTeachers(c.matricola);else{fillCourses(c.corso);fillYears(String(c.anno??0));fillPaths(c.id);}
+}
+function showSearch(focus=true){
+ ++seq;controller?.abort();controller=null;active=null;loaded=false;lessons=[];render();setStatus('');
+ $('schedule').hidden=true;$('search-screen').hidden=false;
+ document.title='Orari UniCh · Cerca un orario';
+ if(focus){window.scrollTo(0,0);$('select-title').focus({preventScroll:true});}
+}
+function openChoice(c,{navigate=true,remember=true,focus=true}={}){
+ if(!c)return;active=c;if(remember)saveChoice(c);
+ if(navigate)history.pushState({[SCREEN_KEY]:'schedule',choice:choiceKey(c)},'');
+ $('search-screen').hidden=true;$('schedule').hidden=false;
+ $('calendar-title').textContent=c.corso;$('chosen').textContent=c.descrizione;$('official').href=c.url;
+ document.title=`Orari UniCh · ${c.corso}`;
+ week=monday(dayKey(Date.now()));day=dayKey(Date.now());load();
+ if(focus){window.scrollTo(0,0);$('calendar-title').focus({preventScroll:true});}
+}
+function backToSearch(){if(history.state?.[SCREEN_KEY]==='schedule')history.back();else showSearch();}
+window.addEventListener('popstate',()=>{const state=history.state;const c=state?.[SCREEN_KEY]==='schedule'?resolveChoice(state.choice):null;if(c){restoreFields(c);openChoice(c,{navigate:false,remember:false});}else showSearch();});
+
 function move(n){week=addDays(week,n*7);day=addDays(day,n*7);load();}
 function icsEscape(s){return String(s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');}
 function stamp(s){return new Date(s).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');}
@@ -64,10 +93,14 @@ async function init(){
  readCatalog('calendari.json').then(data=>{courses=data.corsi.sort((a,b)=>a.nome.localeCompare(b.nome,'it'));}).catch(e=>{courseError='Impossibile leggere il catalogo corsi: '+e.message;}),
  readCatalog('docenti.json').then(data=>{teachers=data.docenti.sort((a,b)=>a.nomeCompleto.localeCompare(b.nomeCompleto,'it'));}).catch(e=>{teacherError='Impossibile leggere il catalogo docenti: '+e.message;})
  ]);
- const c=saved();setMode(c?.kind==='teacher'?'teacher':'course');
- if(c?.kind==='teacher'){fillTeachers(c.matricola);const s=selected();if(s?.matricola===c.matricola)openChoice(s);}
- else if(c){fillCourses(c.corso);fillYears(String(c.anno??0));fillPaths(c.id);const s=selected();if(s?.id===c.id)openChoice(s);}
+ const state=history.state;const previous=saved();const c=resolveChoice(state?.[SCREEN_KEY]==='schedule'?state.choice:previous);
+ $('remember').checked=!!previous||!state?.[SCREEN_KEY];
+ setMode(c?.kind==='teacher'?'teacher':'course');if(c)restoreFields(c);
+ if(state?.[SCREEN_KEY]==='schedule'&&c){openChoice(c,{navigate:false,remember:false,focus:false});}
+ else if(state?.[SCREEN_KEY]==='search'){showSearch(false);}
+ else{history.replaceState({[SCREEN_KEY]:'search'},'');if(c)openChoice(c,{remember:false,focus:false});}
+
 }
 $('mode-course').onclick=()=>setMode('course');$('mode-teacher').onclick=()=>setMode('teacher');$('teacher-search').oninput=()=>fillTeachers($('teacher').value);$('teacher').onchange=()=>{$('load').disabled=!$('teacher').value;};
-$('search').oninput=()=>fillCourses($('course').value);$('course').onchange=()=>fillYears();$('year').onchange=()=>fillPaths();$('load').onclick=()=>openChoice(selected());$('remember').onchange=()=>{if(active)saveChoice(active);else if(!$('remember').checked)saveChoice(null);};$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('today').onclick=()=>{day=dayKey(Date.now());const w=monday(day);if(w!==week){week=w;load();}else{updateWeek();render();}};$('refresh').onclick=load;$('daily').onclick=()=>{view='day';updateWeek();render();};$('weekly').onclick=()=>{view='week';updateWeek();render();};$('subject').onchange=render;$('cancelled').onchange=render;$('export').onclick=exportIcs;
+$('search').oninput=()=>fillCourses($('course').value);$('course').onchange=()=>fillYears();$('year').onchange=()=>fillPaths();$('load').onclick=()=>openChoice(selected());$('back-search').onclick=backToSearch;$('remember').onchange=()=>{if(!$('remember').checked)saveChoice(null);};$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('today').onclick=()=>{day=dayKey(Date.now());const w=monday(day);if(w!==week){week=w;load();}else{updateWeek();render();}};$('refresh').onclick=load;$('daily').onclick=()=>{view='day';updateWeek();render();};$('weekly').onclick=()=>{view='week';updateWeek();render();};$('subject').onchange=render;$('cancelled').onchange=render;$('export').onclick=exportIcs;
 init();setInterval(renderUpcoming,60000);if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
