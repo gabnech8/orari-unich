@@ -1,0 +1,384 @@
+{
+  "raccolta": "2026-12-02T21:06:06.169Z",
+  "fonte": "https://economia.unich.it/pagina-persone-93",
+  "docenti": [
+    {
+      "nomeCompleto": "Vincenzo Acciaro",
+      "matricola": "003642",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003642",
+      "profilo": "https://economia.unich.it/home-acciaro-vincenzo-370",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Gianluca Amato",
+      "matricola": "002732",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002732",
+      "profilo": "https://economia.unich.it/home-amato-gianluca-678",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Eliana Angelini",
+      "matricola": "002763",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002763",
+      "profilo": "https://economia.unich.it/home-angelini-eliana-126",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Flavia Antonacci",
+      "matricola": "002457",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002457",
+      "profilo": "https://economia.unich.it/home-antonacci-flavia-159",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Gilda Antonelli",
+      "matricola": "038762",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=038762",
+      "profilo": "https://economia.unich.it/home-antonelli-gilda-19193",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Ioannis Arzoumanidis",
+      "matricola": "005301",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=005301",
+      "profilo": "https://economia.unich.it/home-arzoumanidis-ioannis-353",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alberto Bagnai",
+      "matricola": "003151",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003151",
+      "profilo": "https://economia.unich.it/home-bagnai-alberto-127",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Roberto Benedetti",
+      "matricola": "002476",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002476",
+      "profilo": "https://economia.unich.it/home-benedetti-roberto-145",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Laura Berardi",
+      "matricola": "003459",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003459",
+      "profilo": "https://economia.unich.it/home-berardi-laura-161",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alfredo Cartone",
+      "matricola": "010151",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=010151",
+      "profilo": "https://economia.unich.it/home-cartone-alfredo-346",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Giacomo Cavuta",
+      "matricola": "001992",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001992",
+      "profilo": "https://economia.unich.it/home-cavuta-giacomo-128",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alessandra Cretarola",
+      "matricola": "005257",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=005257",
+      "profilo": "https://economia.unich.it/home-cretarola-alessandra-22452",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Guglielmo D'amico",
+      "matricola": "003602",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003602",
+      "profilo": "https://economia.unich.it/home-damico-guglielmo-3204",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Francesco D'Esposito",
+      "matricola": "000534",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=000534",
+      "profilo": "https://economia.unich.it/home-desposito-francesco-129",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Tiziana De Cristofaro",
+      "matricola": "002242",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002242",
+      "profilo": "https://economia.unich.it/home-de-cristofaro-tiziana-163",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Massimo Del Gatto",
+      "matricola": "004624",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=004624",
+      "profilo": "https://economia.unich.it/home-del-gatto-massimo-164",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Fausto Di Biase",
+      "matricola": "002477",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002477",
+      "profilo": "https://economia.unich.it/home-di-biase-fausto-130",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Elisa Di Febo",
+      "matricola": "006267",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=006267",
+      "profilo": "https://economia.unich.it/home-di-febo-elisa-2042",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Fabio Fioravanti",
+      "matricola": "002758",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002758",
+      "profilo": "https://economia.unich.it/home-fioravanti-fabio-70",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Marina Fuschi",
+      "matricola": "001181",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001181",
+      "profilo": "https://economia.unich.it/home-fuschi-marina-149",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Luigi Ippoliti",
+      "matricola": "001989",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001989",
+      "profilo": "https://economia.unich.it/home-ippoliti-luigi-131",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Matteo La Torre",
+      "matricola": "006266",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=006266",
+      "profilo": "https://economia.unich.it/home-la-torre-matteo-1245",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Lolita Liberatore",
+      "matricola": "002188",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002188",
+      "profilo": "https://economia.unich.it/home-liberatore-lolita-166",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alessandro Marra",
+      "matricola": "004713",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=004713",
+      "profilo": "https://economia.unich.it/home-marra-alessandro-167",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Christos Mavridis",
+      "matricola": "036412",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=036412",
+      "profilo": "https://economia.unich.it/home-mavridis-christos-16370",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Marialisa Mazzocchitti",
+      "matricola": "008186",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=008186",
+      "profilo": "https://economia.unich.it/home-mazzocchitti-marialisa-385",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Maria Chiara Meo",
+      "matricola": "002449",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002449",
+      "profilo": "https://economia.unich.it/home-meo-maria-chiara-151",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Gianpiero Monaco",
+      "matricola": "007504",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=007504",
+      "profilo": "https://economia.unich.it/home-monaco-gianpiero-16386",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Raffaele Mosca",
+      "matricola": "002727",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002727",
+      "profilo": "https://economia.unich.it/home-mosca-raffaele-168",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Luca Moscardelli",
+      "matricola": "004645",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=004645",
+      "profilo": "https://economia.unich.it/home-luca-moscardelli",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Eugenia Nissi",
+      "matricola": "001662",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001662",
+      "profilo": "https://economia.unich.it/home-nissi-eugenia-133",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Maurizio Parton",
+      "matricola": "002742",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002742",
+      "profilo": "https://economia.unich.it/home-parton-maurizio-169",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Filippo Petroni",
+      "matricola": "015229",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=015229",
+      "profilo": "https://economia.unich.it/home-petroni-filippo-19175",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Luigia Petti",
+      "matricola": "001026",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001026",
+      "profilo": "https://economia.unich.it/home-petti-luigia-135",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Giovanni Pino",
+      "matricola": "016567",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=016567",
+      "profilo": "https://economia.unich.it/home-pino-giovanni-2125",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Gianfranco Piras",
+      "matricola": "003293",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003293",
+      "profilo": "https://economia.unich.it/home-piras-gianfranco-7126",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Paolo Postiglione",
+      "matricola": "002420",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002420",
+      "profilo": "https://economia.unich.it/home-postiglione-paolo-136",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Domenico Raucci",
+      "matricola": "002282",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002282",
+      "profilo": "https://economia.unich.it/home-raucci-domenico-170",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Michele Antonio Rea",
+      "matricola": "001614",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001614",
+      "profilo": "https://economia.unich.it/home-rea-michele-antonio-155",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Maria Alessandra Rossi",
+      "matricola": "016131",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=016131",
+      "profilo": "https://economia.unich.it/home-rossi-maria-alessandra-2120",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Cristina Salvioni",
+      "matricola": "001015",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001015",
+      "profilo": "https://economia.unich.it/home-salvioni-cristina-138",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alessandro Sarra",
+      "matricola": "003353",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003353",
+      "profilo": "https://economia.unich.it/home-sarra-alessandro-139",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Dario Sciulli",
+      "matricola": "003855",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003855",
+      "profilo": "https://economia.unich.it/home-sciulli-dario-171",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Francesca Scozzari",
+      "matricola": "003346",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003346",
+      "profilo": "https://economia.unich.it/home-francesca-scozzari",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Federica Silveri",
+      "matricola": "019725",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=019725",
+      "profilo": "https://economia.unich.it/home-silveri-federica-24590",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alberto Simboli",
+      "matricola": "003297",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003297",
+      "profilo": "https://economia.unich.it/home-simboli-alberto-173",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Raffaella Taddeo",
+      "matricola": "004517",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=004517",
+      "profilo": "https://economia.unich.it/home-taddeo-raffaella-362",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Lara Tarquinio",
+      "matricola": "002074",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002074",
+      "profilo": "https://economia.unich.it/home-tarquinio-lara-142",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Diego Valentinetti",
+      "matricola": "004718",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=004718",
+      "profilo": "https://economia.unich.it/home-valentinetti-diego-363",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Edilio Valentini",
+      "matricola": "001283",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=001283",
+      "profilo": "https://economia.unich.it/home-valentini-edilio-143",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Pasquale Valentini",
+      "matricola": "002592",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002592",
+      "profilo": "https://economia.unich.it/home-valentini-pasquale-174",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Alina Verashchagina",
+      "matricola": "019868",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=019868",
+      "profilo": "https://economia.unich.it/home-verashchagina-alina-7109",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Paolo Vitale",
+      "matricola": "002436",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002436",
+      "profilo": "https://economia.unich.it/home-vitale-paolo-156",
+      "dipartimento": "Economia"
+    },
+    {
+      "nomeCompleto": "Luca Zarrilli",
+      "matricola": "002426",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=002426",
+      "profilo": "https://economia.unich.it/home-zarrilli-luca-144",
+      "dipartimento": "Economia"
+    }
+  ]
+}
