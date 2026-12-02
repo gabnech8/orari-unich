@@ -51,7 +51,61 @@ function updateWeek(){ $('week-label').textContent=`${shortDate.format(noon(week
 function visible(){return lessons.filter(l=>(!$('subject').value||l.title===$('subject').value)&&($('cancelled').checked||!l.cancelled)&&(view==='week'||l.date===day));}
 function renderUpcoming(){const target=$('upcoming');target.hidden=true;if(!loaded)return;const now=Date.now();if(dayKey(now)<week||dayKey(now)>=addDays(week,7))return;const ongoing=lessons.find(l=>l.state==='P'&&Date.parse(l.start)<=now&&Date.parse(l.end)>now);const next=lessons.find(l=>l.state==='P'&&Date.parse(l.start)>now);const l=ongoing||next;if(!l)return;target.hidden=false;target.textContent=ongoing?`In corso · ${l.title} · fino alle ${clock.format(new Date(l.end))}`:`Prossima lezione · ${l.title} · ${longDay.format(new Date(l.start))}, ${clock.format(new Date(l.start))}`;}
 function render(){const root=$('lessons');root.replaceChildren();$('export').disabled=!loaded||!visible().some(l=>l.state==='P');renderUpcoming();if(!loaded)return;const rows=visible();if(!rows.length){root.append(node('p','Nessuna lezione per il periodo e i filtri selezionati.','empty'));return;}let prev='';for(const l of rows){if(l.date!==prev){root.append(node('h3',longDay.format(noon(l.date)),'day-heading'));prev=l.date;}const a=node('article',null,'lesson'+(l.cancelled?' cancel':''));const times=node('div');times.append(node('time',clock.format(new Date(l.start))),node('time',clock.format(new Date(l.end)),'end'));const detail=node('div');detail.append(node('h3',l.title));if(active?.kind==='teacher'&&l.courses.length)detail.append(node('div',l.courses.join(' / '),'detail'));if(l.teachers.length)detail.append(node('div',l.teachers.join(', '),'detail'));detail.append(node('div',l.rooms.join(' / ')||'Aula non indicata','detail'));if(l.type&&l.type!=='Lezione')detail.append(node('div',l.type,'detail'));if(l.cancelled||l.state!=='P')detail.append(node('div',l.cancelled?'ANNULLATA':l.state==='S'?'SOSPESA (stato S)':'Stato Cineca: '+(l.state||'non indicato'),'flag'));a.append(times,node('div',null,'stripe'),detail);root.append(a);}}
-async function load(){if(!active)return;controller?.abort();controller=new AbortController();const local=controller,token=++seq;const timeout=setTimeout(()=>local.abort(),25000);loaded=false;lessons=[];$('subject').replaceChildren(opt('','Tutte le materie'));updateWeek();render();setStatus('Caricamento da Cineca…');$('refresh').disabled=true;try{const isTeacher=active.kind==='teacher';const common={clienteId:'5a65a9ebd9fe4f6d0ccf9df6',pianificazioneTemplate:false,dataInizio:romeMidnight(week),dataFine:romeMidnight(addDays(week,7))};const payload=isTeacher?{...common,matricolaDocente:active.matricola,provvisorio:false}:{...common,mostraImpegniAnnullati:true,mostraIndisponibilitaTotali:true,filtroSfondoId:null,linkCalendarioId:active.id};const r=await fetch(BASE+'/api/Impegni/'+(isTeacher?'impegniCalendarioPubblicoDocente':'getImpegniCalendarioPubblico'),{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload),signal:local.signal});if(!r.ok)throw Error(`HTTP ${r.status}`);const data=await r.json();if(token!==seq)return;lessons=normalise(data,week);loaded=true;for(const t of [...new Set(lessons.map(l=>l.title))].sort((a,b)=>a.localeCompare(b,'it'))) $('subject').append(opt(t,t));setStatus(`${lessons.length} impegni didattici · aggiornato alle ${clock.format(new Date())} (ora italiana)`);render();}catch(e){if(token!==seq)return;setStatus(`Impossibile caricare gli orari (${e.name==='AbortError'?'tempo scaduto':e.message}). Riprova o apri il calendario ufficiale.`,true);}finally{clearTimeout(timeout);if(token===seq)$('refresh').disabled=false;}}
+// Keep the current timetable on screen during an in-place refresh.
+let lastUpdated=null;
+async function load({quiet=false}={}){
+ if(!active)return;
+ const keep=quiet&&loaded;
+ controller?.abort();controller=new AbortController();const local=controller,token=++seq;
+ const timeout=setTimeout(()=>local.abort(),25000);
+ if(!keep){loaded=false;lessons=[];lastUpdated=null;$('subject').replaceChildren(opt('','Tutte le materie'));updateWeek();render();}
+ setStatus(keep?'Aggiornamento da Cineca…':'Caricamento da Cineca…');$('refresh').disabled=true;
+ try{
+  const isTeacher=active.kind==='teacher';
+  const common={clienteId:'5a65a9ebd9fe4f6d0ccf9df6',pianificazioneTemplate:false,dataInizio:romeMidnight(week),dataFine:romeMidnight(addDays(week,7))};
+  const payload=isTeacher?{...common,matricolaDocente:active.matricola,provvisorio:false}:{...common,mostraImpegniAnnullati:true,mostraIndisponibilitaTotali:true,filtroSfondoId:null,linkCalendarioId:active.id};
+  const r=await fetch(BASE+'/api/Impegni/'+(isTeacher?'impegniCalendarioPubblicoDocente':'getImpegniCalendarioPubblico'),{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload),signal:local.signal});
+  if(!r.ok)throw Error(`HTTP ${r.status}`);
+  const data=await r.json();if(token!==seq)return;
+  const fresh=normalise(data,week);const changed=!keep||JSON.stringify(fresh)!==JSON.stringify(lessons);
+  const subject=$('subject').value;
+  lessons=fresh;loaded=true;lastUpdated=new Date();
+  if(changed){
+   $('subject').replaceChildren(opt('','Tutte le materie'));
+   for(const t of [...new Set(lessons.map(l=>l.title))].sort((a,b)=>a.localeCompare(b,'it'))) $('subject').append(opt(t,t));
+   if([...$('subject').options].some(o=>o.value===subject))$('subject').value=subject;
+   render();
+  }else renderUpcoming();
+  setStatus(`${lessons.length} impegni didattici · aggiornato alle ${clock.format(lastUpdated)} (ora italiana)`);
+ }catch(e){
+  if(token!==seq)return;
+  const reason=e.name==='AbortError'?'tempo scaduto':e.message;
+  if(keep&&lastUpdated){setStatus(`Aggiornamento non riuscito (${reason}). Orari dell’ultimo aggiornamento: ${shortDate.format(lastUpdated)}, ${clock.format(lastUpdated)}. Riprova.`,true);renderUpcoming();}
+  else setStatus(`Impossibile caricare gli orari (${reason}). Riprova o apri il calendario ufficiale.`,true);
+ }finally{clearTimeout(timeout);if(token===seq){controller=null;$('refresh').disabled=false;}}
+}
+// Visibility covers mobile Home/lock/app switching; focus also covers desktop windows.
+// A single pending flag and a short debounce merge overlapping lifecycle events.
+let resumePending=false,resumeTimer=null;
+function markAway(){resumePending=true;clearTimeout(resumeTimer);resumeTimer=null;}
+function refreshOnReturn(){
+ if(!resumePending||document.visibilityState!=='visible')return;
+ clearTimeout(resumeTimer);
+ resumeTimer=setTimeout(()=>{
+  resumeTimer=null;
+  if(document.visibilityState!=='visible'||!resumePending)return;
+  resumePending=false;
+  if(!active||$('schedule').hidden||controller)return;
+  load({quiet:true});
+ },150);
+}
+document.addEventListener('visibilitychange',()=>{
+ if(document.visibilityState==='hidden')markAway();else refreshOnReturn();
+});
+window.addEventListener('blur',markAway);
+window.addEventListener('focus',refreshOnReturn);
+window.addEventListener('pagehide',markAway);
+window.addEventListener('pageshow',e=>{if(e.persisted){resumePending=true;refreshOnReturn();}});
 // Two exclusive screens; history stores only a catalog key, not lessons.
 const SCREEN_KEY='orari-unich-screen';
 function choiceKey(c){return c.kind==='teacher'?{kind:'teacher',matricola:c.matricola}:{kind:'course',id:c.id};}
@@ -102,5 +156,5 @@ async function init(){
 
 }
 $('mode-course').onclick=()=>setMode('course');$('mode-teacher').onclick=()=>setMode('teacher');$('teacher-search').oninput=()=>fillTeachers($('teacher').value);$('teacher').onchange=()=>{$('load').disabled=!$('teacher').value;};
-$('search').oninput=()=>fillCourses($('course').value);$('course').onchange=()=>fillYears();$('year').onchange=()=>fillPaths();$('load').onclick=()=>openChoice(selected());$('back-search').onclick=backToSearch;$('remember').onchange=()=>{if(!$('remember').checked)saveChoice(null);};$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('today').onclick=()=>{day=dayKey(Date.now());const w=monday(day);if(w!==week){week=w;load();}else{updateWeek();render();}};$('refresh').onclick=load;$('daily').onclick=()=>{view='day';updateWeek();render();};$('weekly').onclick=()=>{view='week';updateWeek();render();};$('subject').onchange=render;$('cancelled').onchange=render;$('export').onclick=exportIcs;
+$('search').oninput=()=>fillCourses($('course').value);$('course').onchange=()=>fillYears();$('year').onchange=()=>fillPaths();$('load').onclick=()=>openChoice(selected());$('back-search').onclick=backToSearch;$('remember').onchange=()=>{if(!$('remember').checked)saveChoice(null);};$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('today').onclick=()=>{day=dayKey(Date.now());const w=monday(day);if(w!==week){week=w;load();}else{updateWeek();render();}};$('refresh').onclick=()=>load({quiet:true});$('daily').onclick=()=>{view='day';updateWeek();render();};$('weekly').onclick=()=>{view='week';updateWeek();render();};$('subject').onchange=render;$('cancelled').onchange=render;$('export').onclick=exportIcs;
 init();setInterval(renderUpcoming,60000);if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
