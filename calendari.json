@@ -1,0 +1,1901 @@
+{
+  "raccolta": "2026-12-02T20:29:30.374Z",
+  "corsi": [
+    {
+      "nome": "L-22 Scienze delle Attività Motorie e Sportive",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-22-scienze-delle-attivita-motorie-e-sportive",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70a17eefc3bf00119bd523",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a17eefc3bf00119bd523"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70a2a713ffef001161687d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a2a713ffef001161687d"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e709ce913ffef0011616511",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e709ce913ffef0011616511"
+        }
+      ]
+    },
+    {
+      "nome": "L-24 Scienze e Tecniche Psicologiche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/l-24-scienze-e-tecniche-psicologiche",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70a42510dab00012698394",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a42510dab00012698394"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70a516efc3bf00119bd67f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a516efc3bf00119bd67f"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e709ef613ffef00116165df",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e709ef613ffef00116165df"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-1 Infermieristica",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-1-infermieristica",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70a5eeefc3bf00119bd6d4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a5eeefc3bf00119bd6d4"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70a74d57575500115987ef",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a74d57575500115987ef"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70a807efc3bf00119bd7b1",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70a807efc3bf00119bd7b1"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-1 Ostetricia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-1-ostetricia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70aa47efc3bf00119bd8a0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70aa47efc3bf00119bd8a0"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70aaed10dab00012698669",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70aaed10dab00012698669"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70ab83efc3bf00119bd92f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70ab83efc3bf00119bd92f"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-2 Fisioterapia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-2-fisioterapia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70ac6f13ffef0011616e5f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70ac6f13ffef0011616e5f"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70ad1defc3bf00119bda20",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70ad1defc3bf00119bda20"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70ae11efc3bf00119bda8f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70ae11efc3bf00119bda8f"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-2 Logopedia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-2-logopedia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70b24cefc3bf00119bdc11",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b24cefc3bf00119bdc11"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70b2d313ffef00116175a4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b2d313ffef00116175a4"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70b3a510dab00012698918",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b3a510dab00012698918"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-2 Ortottica ed Assistenza Oftalmologica",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-2-ortottica-ed-assistenza-oftalmologica",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70af2113ffef001161714e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70af2113ffef001161714e"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70afc413ffef0011617166",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70afc413ffef0011617166"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70b06310dab00012698858",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b06310dab00012698858"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-2 Terapia Occupazionale",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-2-terapia-occupazionale",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70b4855757550011598ce4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b4855757550011598ce4"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70b506efc3bf00119bdce3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b506efc3bf00119bdce3"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70b5a610dab000126989ac",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70b5a610dab000126989ac"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-3 Dietistica",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-3-dietistica",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70baaf13ffef0011617e58",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70baaf13ffef0011617e58"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70bb655757550011598f8d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bb655757550011598f8d"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70bbd813ffef0011617ea1",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bbd813ffef0011617ea1"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-3 Igiene Dentale",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-3-igiene-dentale",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70bc8cefc3bf00119bdf6d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bc8cefc3bf00119bdf6d"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70bd2210dab00012698ed4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bd2210dab00012698ed4"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70bd9befc3bf00119bdf7b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bd9befc3bf00119bdf7b"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-3 Tecniche di Fisiopatologia Cardiocircolatoria e Perfusione Cardiovascolare",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-3-tecniche-di-fisiopatologia-cardiocircolatoria-e",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70bf38efc3bf00119bdfa7",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bf38efc3bf00119bdfa7"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70bfb8efc3bf00119bdfac",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70bfb8efc3bf00119bdfac"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70c192575755001159907e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70c192575755001159907e"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-3 Tecniche di Laboratorio Biomedico",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-3-tecniche-di-laboratorio-biomedico",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e70c27befc3bf00119be061",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70c27befc3bf00119be061"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e70c30913ffef0011617f98",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70c30913ffef0011617f98"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e70c3aa57575500115990dd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e70c3aa57575500115990dd"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-3 Tecniche di Radiologia Medica, per Immagini e Radioterapia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-3-tecniche-di-radiologia-medica-immagini-e",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e7209fa7c2af0001828a4dd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7209fa7c2af0001828a4dd"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e720a854a6d82001821038b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720a854a6d82001821038b"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e720afb7c2af0001828a4fc",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720afb7c2af0001828a4fc"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-4 Assistenza Sanitaria",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-4-assistenza-sanitaria",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e720bf5b9a2aa001987b6e8",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720bf5b9a2aa001987b6e8"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e720c66e897450019128646",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720c66e897450019128646"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e720cf9b9a2aa001987b716",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720cf9b9a2aa001987b716"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-4 Osteopatia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lsnt-4-osteopatia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "677fd55eb4a3b5001917a6c4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=677fd55eb4a3b5001917a6c4"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "6aa3e50f229d960076fa238c",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aa3e50f229d960076fa238c"
+        }
+      ]
+    },
+    {
+      "nome": "L/SNT-4 Tecniche della Prevenzione nell'Ambiente e nei Luoghi di Lavoro",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lsnt-4-tecniche-della-prevenzione-nellambiente-e-nei",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e720dc04a6d8200182103fd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720dc04a6d8200182103fd"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e720e35b9a2aa001987b76c",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720e35b9a2aa001987b76c"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e720ea54a6d820018210432",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e720ea54a6d820018210432"
+        }
+      ]
+    },
+    {
+      "nome": "LM-9R Biotecnologie Avanzate",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lm-9r-biotecnologie-avanzate",
+      "calendari": [
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "68f8aa1f2b04d5004b265d1e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68f8aa1f2b04d5004b265d1e"
+        }
+      ]
+    },
+    {
+      "nome": "LM-41 Medicina e Chirurgia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lm-41-medicina-e-chirurgia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - LM-41R",
+          "id": "5e72125d7c2af0001828a670",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e72125d7c2af0001828a670"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - LM-41",
+          "id": "5e7212cbe897450019128772",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7212cbe897450019128772"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno - LM-41",
+          "id": "5e72133ae897450019128779",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e72133ae897450019128779"
+        },
+        {
+          "anno": 4,
+          "descrizione": "4 anno - LM-41",
+          "id": "5e7213acb9a2aa001987b8ad",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7213acb9a2aa001987b8ad"
+        },
+        {
+          "anno": 5,
+          "descrizione": "5 anno - LM-41",
+          "id": "5e7214417c2af0001828a6bb",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7214417c2af0001828a6bb"
+        },
+        {
+          "anno": 6,
+          "descrizione": "6 anno - LM-41",
+          "id": "5e7214b5e897450019128799",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7214b5e897450019128799"
+        }
+      ]
+    },
+    {
+      "nome": "LM-46 Odontoiatria e Protesi Dentaria",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-46-odontoiatria-e-protesi-dentaria",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e721555e89745001912879d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e721555e89745001912879d"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e7215bfe8974500191287a2",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7215bfe8974500191287a2"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e72162cb9a2aa001987bc73",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e72162cb9a2aa001987bc73"
+        },
+        {
+          "anno": 4,
+          "descrizione": "4 anno",
+          "id": "5e721689b9a2aa001987bc7a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e721689b9a2aa001987bc7a"
+        },
+        {
+          "anno": 5,
+          "descrizione": "5 anno",
+          "id": "5e7217234a6d820018210747",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7217234a6d820018210747"
+        },
+        {
+          "anno": 6,
+          "descrizione": "6 anno",
+          "id": "615accfc4a71d10019751ec6",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=615accfc4a71d10019751ec6"
+        }
+      ]
+    },
+    {
+      "nome": "LM-51 Psicologia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-51-psicologia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e60f7a48e58a500175d0ae7",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e60f7a48e58a500175d0ae7"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "67d8123b08b79b001ebb58d9",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=67d8123b08b79b001ebb58d9"
+        }
+      ]
+    },
+    {
+      "nome": "LM-51 Psicologia Clinica e della Salute",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-51-psicologia-clinica-e-della-salute",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e733cfed0b8b7001734b97c",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e733cfed0b8b7001734b97c"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e733e927870c70018e5dafd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e733e927870c70018e5dafd"
+        }
+      ]
+    },
+    {
+      "nome": "LM-51 Psicologia Giuridica e Criminologia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-51-psicologia-giuridica-e-criminologia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6981d27779de880054136aaf",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6981d27779de880054136aaf"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "6981d336899fd300732f2fcf",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6981d336899fd300732f2fcf"
+        }
+      ]
+    },
+    {
+      "nome": "LM-51 Psychology of Well-Being and Performance",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-51-psychology-well-being-and-performance",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "63e5073f148e7d18d3280b6a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=63e5073f148e7d18d3280b6a"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "6513e24bde3b7d003f543eef",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6513e24bde3b7d003f543eef"
+        }
+      ]
+    },
+    {
+      "nome": "LM-55  Scienze Cognitive Computazionali",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-55-lm-55-scienze-cognitive-computazionali",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "63e5086827ae7114c51baab2",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=63e5086827ae7114c51baab2"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Percorso A024)",
+          "id": "651a83cad92330003a46dbf8",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=651a83cad92330003a46dbf8"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Percorso A025)",
+          "id": "68d276b6312c81001e0a1280",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68d276b6312c81001e0a1280"
+        }
+      ]
+    },
+    {
+      "nome": "LM-61 Scienze dell'alimentazione e della salute",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-61-scienze-dellalimentazione-e-della-salute",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5d91e63dd8f0a80011723b1a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5d91e63dd8f0a80011723b1a"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e4141aefaebc40017101802",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e4141aefaebc40017101802"
+        }
+      ]
+    },
+    {
+      "nome": "LM-67 Scienze e Tecniche delle Attività Motorie Preventive e Adattate",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-67-scienze-e-tecniche-delle-attivita-motorie-preventive",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e7341eabae42b001b411cd0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7341eabae42b001b411cd0"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e734262bae42b001b411cd9",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734262bae42b001b411cd9"
+        }
+      ]
+    },
+    {
+      "nome": "LM/SNT1 Scienze Infermieristiche e Ostetriche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lmsnt1-scienze-infermieristiche-e",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - Profilo Infermieristico M646",
+          "id": "5e73436e7870c70018e5dbb2",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e73436e7870c70018e5dbb2"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e734409d0b8b7001734ba78",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734409d0b8b7001734ba78"
+        }
+      ]
+    },
+    {
+      "nome": "LM/SNT2 Health Professions of Rehabilitation Sciences",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lmsnt2-health-professions-rehabilitation",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "671b2e8ac3bf0c0019d6df9a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=671b2e8ac3bf0c0019d6df9a"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "671b2f2fdf803d001e9970b3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=671b2f2fdf803d001e9970b3"
+        }
+      ]
+    },
+    {
+      "nome": "L-29 Tecnologie eco sostenibili e tossicologia ambientale (TESTA)",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-29-tecnologie-eco-sostenibili-e-tossicologia-ambientale",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5f63609178b5fe001d1ec04a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f63609178b5fe001d1ec04a"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5f6458a93249db0018363109",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f6458a93249db0018363109"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5f6459463249db0018363163",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f6459463249db0018363163"
+        }
+      ]
+    },
+    {
+      "nome": "LM-13 Chimica e Tecnologia Farmaceutiche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lm-13-chimica-e-tecnologia-farmaceutiche",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e734f31b34a1e00177f4cc2",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734f31b34a1e00177f4cc2"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e734f9b7870c70018e5dda7",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734f9b7870c70018e5dda7"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e735012bae42b001b411ef4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e735012bae42b001b411ef4"
+        },
+        {
+          "anno": 4,
+          "descrizione": "4 anno",
+          "id": "5e73508bbae42b001b411f1f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e73508bbae42b001b411f1f"
+        },
+        {
+          "anno": 5,
+          "descrizione": "5 anno",
+          "id": "5e73510bd0b8b7001734bca8",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e73510bd0b8b7001734bca8"
+        }
+      ]
+    },
+    {
+      "nome": "LM-13 Farmacia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sanitaria/lm-13-farmacia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e7352ee7870c70018e5dde5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7352ee7870c70018e5dde5"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e73536bbae42b001b411f48",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e73536bbae42b001b411f48"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e7353debae42b001b411f4d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7353debae42b001b411f4d"
+        },
+        {
+          "anno": 4,
+          "descrizione": "4 anno",
+          "id": "5e73544abae42b001b411f53",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e73544abae42b001b411f53"
+        },
+        {
+          "anno": 5,
+          "descrizione": "5 anno",
+          "id": "5e7354c9b34a1e00177f4da4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7354c9b34a1e00177f4da4"
+        }
+      ]
+    },
+    {
+      "nome": "LM-71 Scienze e Tecnologie Cosmetiche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-scientifica/lm-71-scienze-e-tecnologie-cosmetiche",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "68dcf62ca845f60019007e38",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68dcf62ca845f60019007e38"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "6a6c4ad41af3cb001963c3e0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6a6c4ad41af3cb001963c3e0"
+        }
+      ]
+    },
+    {
+      "nome": "L-01 Beni Culturali",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-umanistica/l-01-beni-culturali",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6149c625b0fdec0016ecc4b5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6149c625b0fdec0016ecc4b5"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9d656c78ef10083d989d7",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d656c78ef10083d989d7"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "64f9d68d108fd4007df348ca",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d68d108fd4007df348ca"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6149cc1198e5960017ccbbc1",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6149cc1198e5960017ccbbc1"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9d6f0c78ef10083d989df",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d6f0c78ef10083d989df"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "64f9d71e03cae500dd9d17ef",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d71e03cae500dd9d17ef"
+        }
+      ]
+    },
+    {
+      "nome": "L-10 Lettere",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-umanistica/l-10-lettere",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6149c69eb0fdec0016ecc4e5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6149c69eb0fdec0016ecc4e5"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9d13f108fd4007df3479b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d13f108fd4007df3479b"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "64f9d16f0c7dac007d249a45",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d16f0c7dac007d249a45"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6149c6f451f3370017a1a5ae",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6149c6f451f3370017a1a5ae"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9d4a17adf33007d30ea21",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d4a17adf33007d30ea21"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "64f9d4ea108fd4007df3487e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d4ea108fd4007df3487e"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6149c7e8b0fdec0016ecc5ca",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6149c7e8b0fdec0016ecc5ca"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9d54a8f35ab00784bf60b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d54a8f35ab00784bf60b"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "64f9d57a0c7dac007d249ab0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d57a0c7dac007d249ab0"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6149c74098e5960017ccba33",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6149c74098e5960017ccba33"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9d5da0c7dac007d249ad5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d5da0c7dac007d249ad5"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "64f9d6039a7584007e0434ab",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9d6039a7584007e0434ab"
+        }
+      ]
+    },
+    {
+      "nome": "LM-2 & LM-89 Beni Archeologici e Storico-Artistici",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-umanistica/lm-2-lm-89-beni-archeologici-e-storico",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6400a11325f0ee0357848109",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6400a11325f0ee0357848109"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "64f9a8a39a7584007e042c4a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9a8a39a7584007e042c4a"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5d9daa48718f2d00120e6327",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5d9daa48718f2d00120e6327"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "63db78d7b92aa612a6a4051e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=63db78d7b92aa612a6a4051e"
+        }
+      ]
+    },
+    {
+      "nome": "LM-5 & LM-84 Studi storici e patrimonio scrittorio dall’antichità all’età contemporanea",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-umanistica/lm-5-lm-84-studi-storici-e-patrimonio",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "66e29108bca3e1001e322f7a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=66e29108bca3e1001e322f7a"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "68a46d3eb5c44d001e273890",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68a46d3eb5c44d001e273890"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "66e292b51d8f560019e28334",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=66e292b51d8f560019e28334"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "68a470116e83cc00195a4a8e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68a470116e83cc00195a4a8e"
+        }
+      ]
+    },
+    {
+      "nome": "LM-14 & LM-15 Filologia, Linguistica e Tradizioni Letterarie",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-umanistica/lm-14-lm-15-filologia-linguistica-e",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "640079c6984d4804c5fbacdf",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=640079c6984d4804c5fbacdf"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "63ff73cbd100f806e255927a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=63ff73cbd100f806e255927a"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "63db715ba6b79d120d5c9d6f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=63db715ba6b79d120d5c9d6f"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "63db760e35818d0be137f216",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=63db760e35818d0be137f216"
+        }
+      ]
+    },
+    {
+      "nome": "LM-74 Scienze Geologiche per i Rischi, le Risorse e l’Ambiente",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-scientifica/lm-74-scienze-geologiche-i-rischi-le",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6a671e02b0e7470014a66086",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6a671e02b0e7470014a66086"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "6a67201a9e36710014cd39c0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6a67201a9e36710014cd39c0"
+        }
+      ]
+    },
+    {
+      "nome": "L-19 & L-5 Filosofia e Scienze dell'Educazione",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-umanistica/l-19-l-5-filosofia-e-scienze",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "68e8bdfcc451e5001ec50b8c",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68e8bdfcc451e5001ec50b8c"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e8b074b7b901c0018993e06",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e8b074b7b901c0018993e06"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno (percorso L-19)",
+          "id": "68badd867025e80019524c7b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68badd867025e80019524c7b"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno (percorso L-5)",
+          "id": "5c77ce7a559823001003da3b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5c77ce7a559823001003da3b"
+        }
+      ]
+    },
+    {
+      "nome": "L-39 Servizio Sociale",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/l-39-servizio-sociale",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e734c1cb34a1e00177f4bd2",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734c1cb34a1e00177f4bd2"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e734cc47870c70018e5dcff",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734cc47870c70018e5dcff"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e734d367870c70018e5dd23",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734d367870c70018e5dd23"
+        }
+      ]
+    },
+    {
+      "nome": "L-40 Sociologia e Criminologia",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-40-sociologia-e-criminologia",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e734830d0b8b7001734baf6",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734830d0b8b7001734baf6"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e7349377870c70018e5dc4e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e7349377870c70018e5dc4e"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e734a1bbae42b001b411db3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734a1bbae42b001b411db3"
+        }
+      ]
+    },
+    {
+      "nome": "LM-78 Scienze Filosofiche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-78-scienze-filosofiche",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e8b01317b901c0018993ddd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e8b01317b901c0018993ddd"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e8b021a7dbbcb001bd1bc34",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e8b021a7dbbcb001bd1bc34"
+        }
+      ]
+    },
+    {
+      "nome": "LM-87 Politiche e Management per il Welfare",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-87-politiche-e-management-il-welfare",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e734debd0b8b7001734bc42",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734debd0b8b7001734bc42"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e734e5e7870c70018e5dd68",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e734e5e7870c70018e5dd68"
+        }
+      ]
+    },
+    {
+      "nome": "LM-88/LM-62 Interclasse Ricerca sociale politiche sicurezza criminalità",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-88lm-62-interclasse-ricerca-sociale-politiche-della",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "613f09240e1c1100178fdfbd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=613f09240e1c1100178fdfbd"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "630e114abd019f07564e7a3d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e114abd019f07564e7a3d"
+        }
+      ]
+    },
+    {
+      "nome": "L-04 Design",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-04-design",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5d95c0ecf8aaa50011c8d2b2",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5d95c0ecf8aaa50011c8d2b2"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e6f464d9f045c00181a0c38",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f464d9f045c00181a0c38"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e6f471c9f045c00181a0d7e",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f471c9f045c00181a0d7e"
+        }
+      ]
+    },
+    {
+      "nome": "L-21 Scienze dell'Habitat Sostenibile",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-21-scienze-dellhabitat-sostenibile",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "613069ce49dc2b0018747a90",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=613069ce49dc2b0018747a90"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "630e0b421e205105ccfc5d29",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e0b421e205105ccfc5d29"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "630e0c412d451b062a595a40",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e0c412d451b062a595a40"
+        }
+      ]
+    },
+    {
+      "nome": "LM-04 Architettura",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-04-architettura",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e6f48a49f045c00181a0d95",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f48a49f045c00181a0d95"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e6f494b15108d00192bb1aa",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f494b15108d00192bb1aa"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e6f4aff2e6b88001ba84a96",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f4aff2e6b88001ba84a96"
+        },
+        {
+          "anno": 4,
+          "descrizione": "4 anno",
+          "id": "5e6f4bb42e6b88001ba84aba",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f4bb42e6b88001ba84aba"
+        },
+        {
+          "anno": 5,
+          "descrizione": "5 anno",
+          "id": "5e6f4c434ad7a80017fd3a38",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f4c434ad7a80017fd3a38"
+        }
+      ]
+    },
+    {
+      "nome": "LM-12 Eco Inclusive Design",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-12-eco-inclusive-design",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "61306a9772ed4a0017da43ae",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=61306a9772ed4a0017da43ae"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "630e0d4f1e205105ccfc612f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e0d4f1e205105ccfc612f"
+        }
+      ]
+    },
+    {
+      "nome": "L-18 Business Administration",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/l-18-business-administration",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Business Administration)",
+          "id": "5e71d6387c2af00018289c61",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d6387c2af00018289c61"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Business Administration)",
+          "id": "5e71d5e5e89745001912783d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d5e5e89745001912783d"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno (Economia Azeindale)",
+          "id": "5e6f4fe09f045c00181a0eff",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f4fe09f045c00181a0eff"
+        }
+      ]
+    },
+    {
+      "nome": "L-33 Economics and Finance",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/l-33-economics-and-finance",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Economics and Finance)",
+          "id": "5e71d7b3e8974500191278ab",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d7b3e8974500191278ab"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Economics and Finance)",
+          "id": "5e71d73c7c2af00018289c83",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d73c7c2af00018289c83"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno (Economia e Commercio)",
+          "id": "5e6f52092e6b88001ba84bdb",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f52092e6b88001ba84bdb"
+        }
+      ]
+    },
+    {
+      "nome": "L-33 Economia e Informatica per l'Impresa",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-33-economia-e-informatica-limpresa",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71d8ba4a6d82001820f989",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d8ba4a6d82001820f989"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71d8684a6d82001820f975",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d8684a6d82001820f975"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e6f53ee2e6b88001ba84bf5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f53ee2e6b88001ba84bf5"
+        }
+      ]
+    },
+    {
+      "nome": "LM-56 Economia e Business Analytics",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-56-economia-e-business-analytics",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1anno",
+          "id": "5e71da224a6d82001820f9c3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71da224a6d82001820f9c3"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e6f55814ad7a80017fd3cb1",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f55814ad7a80017fd3cb1"
+        }
+      ]
+    },
+    {
+      "nome": "LM-56 Economics and Finance",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-56-economics-and-finance",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Economics and Finance)",
+          "id": "5e71dc454a6d82001820fa25",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71dc454a6d82001820fa25"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Economics and Finance)",
+          "id": "5e6f57e82e6b88001ba84dfc",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f57e82e6b88001ba84dfc"
+        }
+      ]
+    },
+    {
+      "nome": "LM-77 Business Administration",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-77-business-administration",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Business Administration)",
+          "id": "5e71dcd84a6d82001820fa2d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71dcd84a6d82001820fa2d"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Business Administration)",
+          "id": "5e6f58fa4ad7a80017fd3f90",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f58fa4ad7a80017fd3f90"
+        }
+      ]
+    },
+    {
+      "nome": "L-18 Economia e Management",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-18-economia-e-management",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71e4674a6d82001820fbff",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71e4674a6d82001820fbff"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71e3aab9a2aa001987b0b5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71e3aab9a2aa001987b0b5"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e6f5e634ad7a80017fd4179",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f5e634ad7a80017fd4179"
+        }
+      ]
+    },
+    {
+      "nome": "LM-77 Economia e Management",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-77-economia-e-management",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Management - A11)",
+          "id": "5e6f60e12e6b88001ba8515a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f60e12e6b88001ba8515a"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno (International Enterprise Information Management - A028)",
+          "id": "632abfdf0aca270896427c62",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=632abfdf0aca270896427c62"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Professione e consulenza aziendale - A34)",
+          "id": "5e71e8ea7c2af00018289f40",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71e8ea7c2af00018289f40"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno (Percorso Finanza Banche e Mercati- A079)",
+          "id": "5e71ea91e897450019127e0b",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71ea91e897450019127e0b"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Management - A11)",
+          "id": "632ac0c2046e150acf4a97cf",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=632ac0c2046e150acf4a97cf"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Professione e consulenza aziendale - A34)",
+          "id": "632ac120258fd802be9a4797",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=632ac120258fd802be9a4797"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (Finanza aziendale - A37)",
+          "id": "5e6f62ee2e6b88001ba85245",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f62ee2e6b88001ba85245"
+        }
+      ]
+    },
+    {
+      "nome": "LM-77 Digital Marketing",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-77-digital-marketing",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "6137605851c32d0018307725",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6137605851c32d0018307725"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "61c1e1cbc5cce200195afef3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=61c1e1cbc5cce200195afef3"
+        }
+      ]
+    },
+    {
+      "nome": "L-9 Ingegneria Biomedica",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-scientifica/l-9-ingegneria-biomedica",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5f71ce7c9e03440018b952f0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f71ce7c9e03440018b952f0"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "61306ce950feed00177596f5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=61306ce950feed00177596f5"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "630e0e3d1e205105ccfc6144",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e0e3d1e205105ccfc6144"
+        }
+      ]
+    },
+    {
+      "nome": "L-P01 Professioni tecniche per l'edilizia e il territorio",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-p01-professioni-tecniche-ledilizia-e-il-territorio",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "61306ddf72ed4a0017da43b3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=61306ddf72ed4a0017da43b3"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "630e0ef6403dbc078538ab74",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e0ef6403dbc078538ab74"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "630e0f632d451b062a595ac3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=630e0f632d451b062a595ac3"
+        }
+      ]
+    },
+    {
+      "nome": "L-23 Ingegneria delle Costruzioni",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-23-ingegneria-delle-costruzioni",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71ed9ee897450019127ef5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71ed9ee897450019127ef5"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71ee107c2af0001828a087",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71ee107c2af0001828a087"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e71ee96e897450019127f99",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71ee96e897450019127f99"
+        }
+      ]
+    },
+    {
+      "nome": "L-34 Scienze Geologiche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-34-scienze-geologiche",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5f2974edc1b77a00121c6654",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f2974edc1b77a00121c6654"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "61482de062c88c0018cba805",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=61482de062c88c0018cba805"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5f2975d3c1b77a00121c6663",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f2975d3c1b77a00121c6663"
+        }
+      ]
+    },
+    {
+      "nome": "LM-21 Ingegneria Biomedica",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-scientifica/lm-21-ingegneria-biomedica",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - INGEGNERIA TISSUTALE, DEGLI ORGANI E DEI BIOMATERIALI (A080)",
+          "id": "633d2918cd1bbb0e125e72e4",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=633d2918cd1bbb0e125e72e4"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno - INGEGNERIA BIOMEDICA AEROSPAZIALE (A081)",
+          "id": "6aabaae4688b2400e5ca93da",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aabaae4688b2400e5ca93da"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno - TELEMEDICINA, VIRTUAL HOSPITAL, PROSTETICA AVANZATA E ROBOTICA (A042)",
+          "id": "6aabb31308aed400b49c8192",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aabb31308aed400b49c8192"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - TELEMEDICINA, VIRTUAL HOSPITAL, PROSTETICA AVANZATA E ROBOTICA (A042)",
+          "id": "6aabb372688b2400e5ca9813",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aabb372688b2400e5ca9813"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - MATERIALI E TECNOLOGIE PER LA BIOMEDICINA (A043)",
+          "id": "64f9a5dd8f35ab00784bee2c",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64f9a5dd8f35ab00784bee2c"
+        }
+      ]
+    },
+    {
+      "nome": "LM-24 Ingegneria delle Costruzioni",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-scientifica/lm-24-ingegneria-delle-costruzioni",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - RISCHIO E STRUTTURE (A003)",
+          "id": "5e71ecda7c2af0001828a060",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71ecda7c2af0001828a060"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - RISCHIO E STRUTTURE (A003)",
+          "id": "5e6f66434ad7a80017fd45bb",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f66434ad7a80017fd45bb"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno - SOSTENIBILITÀ E ENERGIA (A004)",
+          "id": "6aaba4f536a98b00cb1c97f5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aaba4f536a98b00cb1c97f5"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - SOSTENIBILITÀ E ENERGIA (A004)",
+          "id": "6aaba663688b2400e5ca915c",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aaba663688b2400e5ca915c"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno - ENGINEERING AND MANAGEMENT OF CULTURAL HERITAGE (A041)",
+          "id": "6aaba6fa08aed400b49c78a1",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aaba6fa08aed400b49c78a1"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - ENGINEERING AND MANAGEMENT OF CULTURAL HERITAGE (A041)",
+          "id": "6aaba747e7437400198a3faf",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6aaba747e7437400198a3faf"
+        }
+      ]
+    },
+    {
+      "nome": "LM-74 Planetary Sciences",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-scientifica/lm-74-planetary-sciences",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - Planetary Sciences and Space Exploration",
+          "id": "64b54c020d88a8002ce22526",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64b54c020d88a8002ce22526"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - Planetary Sciences and Space Exploration",
+          "id": "5f29793d3da958001282f359",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f29793d3da958001282f359"
+        },
+        {
+          "anno": 1,
+          "descrizione": "1 anno - Earth Observation",
+          "id": "6a9fdb8fbfee950015340e86",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6a9fdb8fbfee950015340e86"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - Earth Observation",
+          "id": "6a9fdbd4bfee950015340ea1",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6a9fdbd4bfee950015340ea1"
+        }
+      ]
+    },
+    {
+      "nome": "L-11 Lingue e Letterature Straniere",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-11-lingue-e-letterature-straniere",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71f3ff7c2af0001828a17d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f3ff7c2af0001828a17d"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71f4604a6d820018210082",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f4604a6d820018210082"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e71f4c97c2af0001828a195",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f4c97c2af0001828a195"
+        }
+      ]
+    },
+    {
+      "nome": "L-12 Mediazione Linguistica e Comunicazione Interculturale",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-12-mediazione-linguistica-e-comunicazione-interculturale",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71f5644a6d8200182100ac",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f5644a6d8200182100ac"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71f5c44a6d8200182100b7",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f5c44a6d8200182100b7"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e71f633b9a2aa001987b405",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f633b9a2aa001987b405"
+        }
+      ]
+    },
+    {
+      "nome": "LM-37 Lingue, letterature e Culture Moderne",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-37-lingue-letterature-e-culture-moderne",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71f6cf4a6d8200182100c5",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f6cf4a6d8200182100c5"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71f722e89745001912810f",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f722e89745001912810f"
+        }
+      ]
+    },
+    {
+      "nome": "LM-38 Lingue Straniere per l'Impresa e la Cooperazione Internazionale",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-38-lingue-straniere-limpresa-e-la-cooperazione",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71f32f7c2af0001828a176",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71f32f7c2af0001828a176"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e6f69139f045c00181a1932",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f69139f045c00181a1932"
+        }
+      ]
+    },
+    {
+      "nome": "L-33 Economia, Imprese e Mercati Finanziari",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/l-33-economia-imprese-e-mercati-finanziari",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - L-33 Economia, Imprese e Mercati Finanziari",
+          "id": "5e6f72cc4ad7a80017fd4775",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f72cc4ad7a80017fd4775"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - L-33 Economia, Imprese e Mercati Finanziari",
+          "id": "5e71fa717c2af0001828a26a",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71fa717c2af0001828a26a"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno - L-33 Economia, Imprese e Mercati Finanziari",
+          "id": "5e71face7c2af0001828a278",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71face7c2af0001828a278"
+        }
+      ]
+    },
+    {
+      "nome": "L-41 Data Analytics per l’Economia e la Società",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/l-41-data-analytics-leconomia-e-la-societa",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno - L-41 Data Analytics per l’Economia e la Società",
+          "id": "68a2d6d46e83cc00195a3bae",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68a2d6d46e83cc00195a3bae"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno - L-41 Data Analytics per l’Economia e la Società",
+          "id": "68a2d7f26e3fc4001eec6143",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68a2d7f26e3fc4001eec6143"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno - L-41 Data Analytics per l’Economia e la Società",
+          "id": "68a2d860bff9600019a98160",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=68a2d860bff9600019a98160"
+        }
+      ]
+    },
+    {
+      "nome": "LM-56 Economia del Turismo e della Cultura / Economia e Finanza delle Imprese e degli Ecosistemi",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-56-economia-del-turismo-e-della-cultura",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno (LM-56 Economia del Turismo e della Cultura)",
+          "id": "6319855d465f530b7179826d",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6319855d465f530b7179826d"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (LM-56 Economia e Finanza delle Imprese e degli Ecosistemi - Percorso A055)",
+          "id": "5e71ff98b9a2aa001987b579",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71ff98b9a2aa001987b579"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno (LM-56 Economia e Finanza delle Imprese e degli Ecosistemi - Percorso A056)",
+          "id": "64ca4ab28c3068002d2696d0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=64ca4ab28c3068002d2696d0"
+        }
+      ]
+    },
+    {
+      "nome": "LM-56 Economia e Scienze Comportamentali",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-56-economia-e-scienze-comportamentali",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno LM-56 Economia e Scienze Comportamentali",
+          "id": "615aa8db4a71d10019750856",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=615aa8db4a71d10019750856"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno LM-56 Economia e Scienze Comportamentali",
+          "id": "613afe79da7aec0018faa6e3",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=613afe79da7aec0018faa6e3"
+        }
+      ]
+    },
+    {
+      "nome": "LM-85 Scienze Pedagogiche",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/area-sociale/lm-85-scienze-pedagogiche",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e8b038b9fb7df0017e256da",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e8b038b9fb7df0017e256da"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e8b04a37b901c0018993dfc",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e8b04a37b901c0018993dfc"
+        }
+      ]
+    },
+    {
+      "nome": "L-14 Servizi Giuridici per l'Impresa",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/l-14-servizi-giuridici-limpresa",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5e71d4674a6d82001820f844",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d4674a6d82001820f844"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5e71d409e8974500191277ef",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e71d409e8974500191277ef"
+        },
+        {
+          "anno": 3,
+          "descrizione": "3 anno",
+          "id": "5e6f4e269f045c00181a0e68",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5e6f4e269f045c00181a0e68"
+        }
+      ]
+    },
+    {
+      "nome": "LM SC-GIUR Scienze giuridiche per l'internazionalizzazione e l'innovazione dell'impresa",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni/lm-sc-giur-scienze-giuridiche-linternazionalizzazione-e",
+      "calendari": [
+        {
+          "anno": 1,
+          "descrizione": "1 anno",
+          "id": "5d91cfac5d0d910013e0d9ea",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5d91cfac5d0d910013e0d9ea"
+        },
+        {
+          "anno": 2,
+          "descrizione": "2 anno",
+          "id": "5f8072a04485c80012951977",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5f8072a04485c80012951977"
+        }
+      ]
+    },
+    {
+      "nome": "Lettorato LEDL - Dipartimento di Lingue",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni",
+      "calendari": [
+        {
+          "anno": null,
+          "descrizione": "Lettorato LEDL - Dipartimento di Lingue",
+          "id": "6358dcc629a87a1975b7a2fd",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=6358dcc629a87a1975b7a2fd"
+        }
+      ]
+    },
+    {
+      "nome": "Lettorato",
+      "fonte": "https://www.unich.it/didattica/frequentare/calendario-lezioni",
+      "calendari": [
+        {
+          "anno": null,
+          "descrizione": "Lettorato",
+          "id": "5cf8d9f381e9060012acfbe0",
+          "url": "https://unich.prod.up.cineca.it/calendarioPubblico/linkCalendarioId=5cf8d9f381e9060012acfbe0"
+        }
+      ]
+    }
+  ]
+}
