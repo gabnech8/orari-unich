@@ -3,6 +3,13 @@
   "fonte": "https://economia.unich.it/pagina-persone-93",
   "docenti": [
     {
+      "nomeCompleto": "Francesco Accettella",
+      "matricola": "006736",
+      "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=006736",
+      "profilo": "https://economia.unich.it/home-accettella-francesco-939",
+      "dipartimento": "Economia"
+    },
+    {
       "nomeCompleto": "Vincenzo Acciaro",
       "matricola": "003642",
       "calendario": "https://unich.prod.up.cineca.it/calendarioPubblico/matricola=003642",
