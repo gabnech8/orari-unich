@@ -1,4 +1,19 @@
-const CACHE='orari-unich-v4.1';const FILES=['./','./index.html','./style.css','./app.js','./calendari.json','./docenti.json','./manifest.json','./icon-192.png','./icon-512.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('orari-unich-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith(fetch(e.request).catch(()=>caches.match(e.request).then(r=>r||Response.error())));});
+// Migration only: retire the worker installed by previous versions.
+// No fetch interception and no offline cache are installed by this version.
+self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
+self.addEventListener('activate', event => event.waitUntil((async () => {
+  const scope = self.registration.scope;
+  try {
+    for (const name of await caches.keys()) {
+      if (!name.startsWith('orari-unich-')) continue;
+      const cache = await caches.open(name);
+      for (const request of await cache.keys()) {
+        if (request.url.startsWith(scope)) await cache.delete(request);
+      }
+      if ((await cache.keys()).length === 0) await caches.delete(name);
+    }
+  } finally {
+    try { await self.clients.claim(); }
+    finally { await self.registration.unregister(); }
+  }
+})()));
