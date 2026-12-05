@@ -66,3 +66,43 @@
 :root[data-theme="dark"] :is(button,input,select,a,summary):focus-visible{outline-color:#83B9F4}
 @media(prefers-reduced-transparency:reduce){:root[data-theme="dark"] :is(.brand,.panel,.toolbar,.screen-nav button,.actions){background:#28394C}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root[data-theme="dark"] :is(.brand,.panel,.toolbar,.screen-nav button,.actions){background:#28394C}}
+
+/* v4.4 — The timetable is the content; navigation floats above it. */
+body.schedule-open main{padding-bottom:calc(118px + env(safe-area-inset-bottom,0px))}
+#schedule{padding-top:10px}
+#schedule .screen-nav{margin-bottom:13px}
+#schedule .schedule-head{margin-bottom:10px}
+#schedule .status{margin:8px 2px;font-size:11px}
+#schedule .next-card{margin:8px 0 12px;padding:10px 12px;font-size:13px}
+#schedule .day-heading:first-child{margin-top:12px}
+#schedule .days{margin:12px 0 8px}
+.calendar-dock{position:fixed;z-index:30;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(460px,calc(100% - 24px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)));display:grid;grid-template-columns:44px minmax(0,1fr) 44px 62px;align-items:center;gap:4px;padding:7px 8px;border:1px solid var(--rim);border-radius:29px;background:rgba(248,252,253,.88);box-shadow:0 12px 40px #19374630,inset 0 1px 0 #ffffffda;-webkit-backdrop-filter:blur(26px) saturate(155%);backdrop-filter:blur(26px) saturate(155%)}
+.calendar-dock button{padding:0;min-height:48px;display:grid;place-items:center;box-shadow:none;background:transparent;border:0;border-radius:20px;color:var(--ink)}
+.calendar-dock button:active{background:#dce6eb}
+.calendar-dock svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.calendar-dock .dock-arrow{color:var(--accent-dark)}
+.dock-period{display:flex;flex-direction:column;justify-content:center;text-align:center;min-width:0;line-height:1.25;gap:3px}
+.dock-period span{font-size:10px;font-weight:650;color:var(--muted)}
+.dock-period strong{font-size:clamp(12px,3.8vw,16px);font-weight:750;letter-spacing:-.025em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.calendar-dock .dock-options{border-left:1px solid var(--line);border-radius:0 18px 18px 0;gap:2px;align-content:center;color:var(--accent-dark)}
+.dock-options span{font-size:10px;line-height:1.1;font-weight:650}
+.dock-options circle{fill:#f4f9fa}
+#calendar-options{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,520px);max-width:100%;max-height:calc(100dvh - 24px);padding:0;color:var(--ink);border:1px solid var(--rim);border-radius:28px 28px 0 0;background:#f5fafb;box-shadow:0 -16px 70px #112c4938;overflow:auto}
+#calendar-options::backdrop{background:#142c4652;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.sheet-content{padding:10px 22px calc(22px + env(safe-area-inset-bottom,0px))}
+.sheet-handle{width:34px;height:4px;margin:0 auto 13px;border-radius:5px;background:var(--muted);opacity:.5}
+.sheet-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.sheet-heading h2{margin:0;font-size:1.35rem}
+.sheet-heading button{width:44px;padding:0;border-radius:50%;font-size:26px;line-height:1}
+.sheet-actions{display:grid;gap:8px;margin-top:12px;border-top:1px solid var(--line);padding-top:14px}
+.sheet-actions a{padding:12px 0;text-align:center;font-size:14px;font-weight:650}
+:root[data-theme="dark"] .calendar-dock{background:rgba(40,57,76,.9);box-shadow:0 12px 40px #0007,inset 0 1px 0 #ffffff20}
+:root[data-theme="dark"] .calendar-dock button{background:transparent;box-shadow:none;border:0;color:var(--accent)}
+:root[data-theme="dark"] .calendar-dock button:active{background:#3B4D61}
+:root[data-theme="dark"] .calendar-dock .dock-options{border-left:1px solid var(--line)}
+:root[data-theme="dark"] .dock-options circle{fill:#28394C}
+:root[data-theme="dark"] #calendar-options{background:#1C293A;box-shadow:0 -16px 70px #0008}
+@media(min-width:700px){#calendar-options{bottom:calc(12px + env(safe-area-inset-bottom,0px));border-radius:28px}}
+@media(max-width:350px){.calendar-dock{grid-template-columns:44px minmax(0,1fr) 44px 56px;gap:2px;padding:6px}.dock-period strong{font-size:12px}.sheet-content{padding-inline:15px}}
+@media(prefers-reduced-transparency:reduce){.calendar-dock{background:#f5fafb;-webkit-backdrop-filter:none;backdrop-filter:none}:root[data-theme="dark"] .calendar-dock{background:#28394C}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.calendar-dock{background:#f5fafb}:root[data-theme="dark"] .calendar-dock{background:#28394C}}
